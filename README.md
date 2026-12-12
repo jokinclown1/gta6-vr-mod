@@ -2,8 +2,11 @@
 
 An unofficial, fan-made mod that shows the PC-translated Xbox build of GTA VI in a
 SteamVR headset: head tracking, stereo 3D made from the game's depth buffer, the
-HUD as a flat layer, head aiming in first person, and PS VR2 Sense controllers
-as the game's gamepad.
+HUD as a flat layer, and head aiming in first person.
+
+> **Motion controls are NOT implemented yet.** Your hands are not tracked into the
+> game: no arms, no aiming or grabbing with the controllers. PS VR2 Sense controllers
+> only work as an ordinary gamepad (sticks and buttons), the same as holding an Xbox pad.
 
 ## ⬇️ Download
 
@@ -95,14 +98,14 @@ on every push.
   so the frame rate stays the game's own).
 - Submits the eye pictures to SteamVR through OpenVR's compositor.
 - Finds the game's UI layer and draws it flat in front of the player.
-- Reads the Sense controllers from SteamVR and hands them to the runtime's SDL3
-  as a virtual gamepad.
+- Reads the Sense controllers' sticks and buttons from SteamVR and hands them to
+  the runtime's SDL3 as a virtual gamepad (no motion controls).
 
 ## Known limits
 
 See the tester notes. In short: the frame rate is the game's own (about 30-45 fps
 on the test PC), short black frames at camera cuts and when the phone comes up,
-no motion-controlled arms yet, untested on other headsets and controllers.
+**no motion controls yet** (the Sense controllers are only a gamepad), untested on other headsets and controllers.
 
 ## Credits
 
