@@ -7,6 +7,9 @@ HUD as a flat layer, and head aiming in first person.
 > **Motion controls are NOT implemented yet.** Your hands are not tracked into the
 > game: no arms, no aiming or grabbing with the controllers. PS VR2 Sense controllers
 > only work as an ordinary gamepad (sticks and buttons), the same as holding an Xbox pad.
+>
+> **A traditional gamepad (Xbox or similar) is the recommended way to play.** Using the
+> Sense controllers as a pad is optional and less tested.
 
 ## ⬇️ Download
 
@@ -33,6 +36,7 @@ HUD as a flat layer, and head aiming in first person.
   no 3D. Ray reconstruction is needed for the car-mirror depth.
 - **SteamVR**, started with the headset on before the game.
 - Valve's **OpenVR** library `openvr_api.dll` 2.15.6 (already in the download zip, as `vrprobe-openvr.bin`).
+- **A traditional gamepad (recommended)**, e.g. an Xbox controller.
 - A numpad for the mod's keys.
 
 ## Installing
