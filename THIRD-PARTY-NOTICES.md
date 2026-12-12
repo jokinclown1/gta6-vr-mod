@@ -46,7 +46,7 @@ SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
 At run time the mod calls functions of the `SDL3.dll` that the game runtime has
 already loaded (to add a virtual gamepad). SDL is not included or redistributed.
-<https://github.com/libsdl-org/SDL>, Copyright (C) 1997-2025 Sam Lantinga.
+<https://github.com/libsdl-org/SDL>.
 
 ## D3DCompiler / Direct3D 12 / Windows – Microsoft
 
