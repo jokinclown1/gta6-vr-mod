@@ -1,0 +1,1 @@
+This file switches off the read-only research hooks on the game's arm code. Delete it to turn them on.

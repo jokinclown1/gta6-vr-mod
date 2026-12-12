@@ -1,0 +1,30 @@
+# build output
+build/
+*.dll
+*.o
+*.obj
+*.exe
+*.zip
+
+# Valve's OpenVR library: not kept in the repository (see README)
+*.bin
+openvr_api.dll
+
+# files the mod writes at run time
+*.log
+vrprobe-*.bin
+vrprobe-actions.json
+vrprobe-bindings-*.json
+
+# never commit game, runtime or save files
+*.pak
+*.rpf
+saves/
+settings.ini
+
+# editor / OS clutter
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db

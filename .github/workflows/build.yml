@@ -1,0 +1,22 @@
+name: build
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  dll:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install MinGW-w64
+        run: sudo apt-get update && sudo apt-get install -y gcc-mingw-w64-x86-64
+      - name: Build
+        run: make CC=x86_64-w64-mingw32-gcc package
+      - uses: actions/upload-artifact@v4
+        with:
+          name: vrprobe
+          path: |
+            build/vrprobe.dll
+            build/vrprobe-noarm.txt
