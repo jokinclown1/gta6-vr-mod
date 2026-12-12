@@ -5,6 +5,12 @@ SteamVR headset: head tracking, stereo 3D made from the game's depth buffer, the
 HUD as a flat layer, head aiming in first person, and PS VR2 Sense controllers
 as the game's gamepad.
 
+## ⬇️ Download
+
+**[Download test build v69 (zip)](https://github.com/jokinclown1/gta6-vr-mod/releases/download/v69/gta6-vr-mod-test-v69.zip)**
+(or see [Releases](https://github.com/jokinclown1/gta6-vr-mod/releases)). Nothing to build: unzip, then follow
+[Installing](#installing) below. The source code and build steps further down are only for people who want to change the mod.
+
 > **Status: experimental test build.** It has been tested on one PC only
 > (PS VR2 through SteamVR, NVIDIA RTX card, Vodka runtime). Expect rough edges.
 
@@ -23,20 +29,23 @@ as the game's gamepad.
   The 3D depth is picked up at the DLSS step: without DLSS you get head tracking but
   no 3D. Ray reconstruction is needed for the car-mirror depth.
 - **SteamVR**, started with the headset on before the game.
-- Valve's **OpenVR** library `openvr_api.dll` version **2.15.6** (see below).
+- Valve's **OpenVR** library `openvr_api.dll` 2.15.6 (already in the download zip, as `vrprobe-openvr.bin`).
 - A numpad for the mod's keys.
 
 ## Installing
 
 1. Close the game.
 2. Make a folder called `mods` beside `vodka.exe` (if there is none).
-3. Put these files in it:
-   - `vrprobe.dll` (from a release, or built yourself, see below)
+3. Copy the three files from the downloaded zip into it: `vrprobe.dll`,
+   `vrprobe-openvr.bin` and `vrprobe-noarm.txt`. That's all.
+
+   (Building it yourself instead? You need:
+   - `vrprobe.dll` built as described under Building
    - `vrprobe-openvr.bin`: Valve's `openvr_api.dll` 2.15.6, **renamed**. Get it
      from the official release
      <https://github.com/ValveSoftware/openvr/releases/tag/v2.15.6>
      (file `bin/win64/openvr_api.dll` in the source archive).
-   - `vrprobe-noarm.txt` from [`dist/`](dist/) (switches off research hooks you don't need).
+   - `vrprobe-noarm.txt` from [`dist/`](dist/) (switches off research hooks you don't need).)
 4. Start SteamVR, then the game. Vodka's log should say `Mod vrprobe loaded`.
    The mod writes its own log to `mods\vrprobe.log`.
 
