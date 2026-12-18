@@ -1,0 +1,1 @@
+v130 pace rule off (the slow fire after quick shots): remove this file to switch it back on

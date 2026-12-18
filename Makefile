@@ -13,7 +13,7 @@ build/vrprobe.dll: src/vrprobe.c
 	$(CC) $(CFLAGS) -o $@ $< $(LDFLAGS)
 
 package: build/vrprobe.dll
-	cp dist/vrprobe-noarm.txt build/
+	cp dist/*.txt build/
 
 clean:
 	rm -rf build

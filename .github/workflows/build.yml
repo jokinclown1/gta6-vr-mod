@@ -19,4 +19,4 @@ jobs:
           name: vrprobe
           path: |
             build/vrprobe.dll
-            build/vrprobe-noarm.txt
+            build/*.txt

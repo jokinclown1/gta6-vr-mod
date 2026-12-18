@@ -1,0 +1,1 @@
+cloth hunt recorder off (it gave its log; its watch code had a race that crashed the game at 7:23 PM on 2026-12-15)
