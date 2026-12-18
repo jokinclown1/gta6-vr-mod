@@ -56,6 +56,21 @@ To remove it, delete `vrprobe.dll` from `mods`. Nothing in the game or the runti
 
 Pick up a normal gamepad at any time to play with head aiming instead (the mod switches by itself).
 
+## What you can do
+
+- Shoot in mid-air: jumps, vaults, slides over cars, drops and long falls.
+- Hold Cross in the air to ragdoll. Long falls ragdoll just before the ground.
+- Parachute landings ragdoll at the touchdown instead of glitching.
+- Swing at doors to kick them open, and use R1 for cover.
+- Carry a keg or tank: R2 throws it, Square drops it.
+- Shoot from either hand. Reloads work in both hands.
+- Shots leave along the barrel you are holding. Each pull of a pistol is one round.
+- The gun buzzes on every shot (harder for shotguns and snipers).
+- Your clothes, sleeves and watch follow your arms in first person.
+- Crouch by squatting for real, and lean with the waist bend (tap R3).
+- The game never reloads on its own. Only your Square does.
+- The view stays steady during parkour.
+
 ## Good to know
 
 - Motion controls work in **first person** on foot. Third person and vehicles are the game's own controls.
