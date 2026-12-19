@@ -5,7 +5,7 @@ SteamVR headset: head tracking, 3D from the game's depth, and **full motion cont
 (your arms in the game, the gun in your hand, aim by pointing, two-hand grips, reloads,
 melee by swinging, room-scale walking and crouching).
 
-## ⬇️ Download
+## Download
 
 **[Download v265 (zip)](https://github.com/jokinclown1/gta6-vr-mod/releases/download/v265/gta6-vr-mod-v265.zip)**
 (or see [Releases](https://github.com/jokinclown1/gta6-vr-mod/releases)).
