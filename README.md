@@ -79,6 +79,20 @@ Pick up a normal gamepad at any time to play with head aiming instead (the mod s
 - The mod writes logs and study files into `mods` (they can get large). Delete them whenever you like.
   If something goes wrong, `mods\vrprobe.log` is what helps.
 
+## Physical reloading
+
+Reloading by hand (dropping the magazine, putting in a new one, pulling the slide) is **not
+planned** for this mod. It is beyond the scope of this project. Square plays the game's own
+reload animation instead.
+
+If you want to build it yourself on top of this mod, please do.
+
+## Using or changing this mod
+
+You are welcome to take parts of this mod, change it, or build your own mod from it. All that is
+asked is credit: name this project, and the sources listed under [Credits](#credits) that your
+part builds on. Keep the licence text with the code, as the [MIT Licence](LICENSE) says.
+
 ## Building
 
 One C file, [`src/vrprobe.c`](src/vrprobe.c), built with MinGW-w64 GCC:
