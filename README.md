@@ -85,7 +85,10 @@ Reloading by hand (dropping the magazine, putting in a new one, pulling the slid
 planned** for this mod. It is beyond the scope of this project. Square plays the game's own
 reload animation instead.
 
-If you want to build it yourself on top of this mod, please do.
+That said, if there's a gun nut out there who wants to take on physical reloading and weapon
+handling, go for it. It will probably take a while, which is why I'm not doing it myself. But if
+you do build it, let me know, because I really want to try it out. Opening an
+[issue](https://github.com/jokinclown1/gta6-vr-mod/issues) here is the easiest way to reach me.
 
 ## Using or changing this mod
 
