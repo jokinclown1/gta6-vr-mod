@@ -58,6 +58,8 @@ Pick up a normal gamepad at any time to play with head aiming instead (the mod s
 
 ## What you can do
 
+**[See the features in action, with clips from the game](FEATURES.md)**
+
 - Shoot in mid-air: jumps, vaults, slides over cars, drops and long falls.
 - Hold Cross in the air to ragdoll. Long falls ragdoll just before the ground.
 - Parachute landings ragdoll at the touchdown instead of glitching.
