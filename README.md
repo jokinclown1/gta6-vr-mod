@@ -81,6 +81,23 @@ Pick up a normal gamepad at any time to play with head aiming instead (the mod s
 - The mod writes logs and study files into `mods` (they can get large). Delete them whenever you like.
   If something goes wrong, `mods\vrprobe.log` is what helps.
 
+## Physical reloading
+
+Reloading by hand (dropping the magazine, putting in a new one, pulling the slide) is **not
+planned** for this mod. It is beyond the scope of this project. Square plays the game's own
+reload animation instead.
+
+That said, if there's a gun nut out there who wants to take on physical reloading and weapon
+handling, go for it. It will probably take a while, which is why I'm not doing it myself. But if
+you do build it, let me know, because I really want to try it out. Opening an
+[issue](https://github.com/jokinclown1/gta6-vr-mod/issues) here is the easiest way to reach me.
+
+## Using or changing this mod
+
+You are welcome to take parts of this mod, change it, or build your own mod from it. All that is
+asked is credit: name this project, and the sources listed under [Credits](#credits) that your
+part builds on. Keep the licence text with the code, as the [MIT Licence](LICENSE) says.
+
 ## Building
 
 One C file, [`src/vrprobe.c`](src/vrprobe.c), built with MinGW-w64 GCC:
